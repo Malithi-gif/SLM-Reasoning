@@ -1,0 +1,46 @@
+% Simple PRISMA flow diagram (core studies only).
+% Preamble: \usepackage{tikz} \usetikzlibrary{arrows.meta}
+\definecolor{pSl}{HTML}{b4c0cc}\definecolor{pSlD}{HTML}{3d4d5c}
+\definecolor{pYl}{HTML}{fff2cc}\definecolor{pYlD}{HTML}{d6b656}
+\definecolor{pRd}{HTML}{f8cecc}\definecolor{pRdD}{HTML}{b85450}
+\definecolor{pGr}{HTML}{d5e8d4}\definecolor{pGrD}{HTML}{82b366}
+\definecolor{pBl}{HTML}{dae8fc}\definecolor{pBlD}{HTML}{6c8ebf}
+\definecolor{pBand}{HTML}{5b6b7b}
+\begin{figure}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tikzpicture}[x=1.4mm, y=1.4mm, font=\footnotesize, >={Stealth[length=2.2mm]}, a/.style={->, thick}]
+\draw[thick, fill=pSl, draw=pSlD] (12,101) rectangle (44,113);
+\node[align=flush center, text width=41.8mm] at (28,107) {Records identified from four sources ($n=3{,}476$)};
+\draw[thick, fill=pSl, draw=pSlD] (62,101) rectangle (96,113);
+\node[align=flush center, text width=44.6mm] at (79,107) {Additional records identified through citation search and other sources ($n=85$)};
+\draw[thick, fill=pYl, draw=pYlD] (26,85) rectangle (64,94.5);
+\node[align=flush center, text width=50.2mm] at (45,89.75) {Records after duplicates removed ($n=1{,}598$)};
+\draw[thick, fill=pYl, draw=pYlD] (12,69) rectangle (44,79.5);
+\node[align=flush center, text width=41.8mm] at (28,74.25) {Records screened on title and abstract ($n=1{,}598$)};
+\draw[thick, fill=pRd, draw=pRdD] (62,69) rectangle (96,79.5);
+\node[align=flush center, text width=44.6mm] at (79,74.25) {Records excluded after applying exclusion criteria ($n'=986$)};
+\draw[thick, fill=pYl, draw=pYlD] (12,49.5) rectangle (44,60);
+\node[align=flush center, text width=41.8mm] at (28,54.75) {Full-text articles assessed for eligibility ($n=697$)};
+\draw[thick, fill=pRd, draw=pRdD] (62,49.5) rectangle (96,60);
+\node[align=flush center, text width=44.6mm] at (79,54.75) {Full-text articles excluded with reasons ($n'=443$)};
+\draw[thick, fill=pGr, draw=pGrD] (12,32.5) rectangle (44,43);
+\node[align=flush center, text width=41.8mm] at (28,37.75) {Core studies included in the review ($n=63$)};
+\draw[thick, fill=pBand, draw=pSlD, rounded corners=1.5mm] (1,99) rectangle (7,114);
+\node[rotate=90, text=white] at (4,106.5) {Identification};
+\draw[thick, fill=pBl, draw=pBlD, rounded corners=1.5mm] (1,67) rectangle (7,97);
+\node[rotate=90] at (4,82) {Screening};
+\draw[thick, fill=pBl, draw=pBlD, rounded corners=1.5mm] (1,47.5) rectangle (7,64.5);
+\node[rotate=90] at (4,56) {Eligibility};
+\draw[thick, fill=pGr, draw=pGrD, rounded corners=1.5mm] (1,31) rectangle (7,45.5);
+\node[rotate=90] at (4,38.25) {Included};
+\draw[a] (28,101) -- (28,94.5); \draw[a] (45,85) -- (45,79.5); \draw[a] (44,74.25) -- (62,74.25);
+\draw[a] (28,69) -- (28,60); \draw[a] (44,54.75) -- (62,54.75); \draw[a] (28,49.5) -- (28,43);
+\draw[thick] (38,49.5) -- (38,46.5) -- (79,46.5); \draw[a] (79,46.5) -- (79,43);
+\draw[thick, fill=pYl, draw=pYlD] (62,32.5) rectangle (96,43);
+\node[align=flush center, text width=44.6mm] at (79,37.75) {Studies awaiting classification ($n=191$)};
+\draw[thick] (79,101) -- (79,98) -- (98,98) -- (98,64); \draw[a] (98,64) -- (28,64);
+\end{tikzpicture}}
+\caption{PRISMA flow diagram of study selection, adapted from \citet{page2021prisma}. Searches were run on 30 November 2026 for papers dated January 2023 to August 2026. Only core studies are counted as included; supporting studies and background references are cited but not counted. Exclusion reasons are given in Appendix~\ref{app:selection}.}
+\label{fig:prisma}
+\end{figure}
