@@ -15,7 +15,7 @@ This repository holds the materials behind the literature selection of an anonym
 
 ## How the papers were found
 
-- **Databases:** ACL Anthology, arXiv, Semantic Scholar and Google Scholar were searched on 30 November 2026 for work dated January 2023 to August 2026.
+- **Databases:** ACL Anthology, arXiv, Semantic Scholar and Google Scholar, covering January 2023 to August 2026.
 - **Queries:** one SLM term ("small language model", "compact language model", "lightweight language model") combined with one strand term (reasoning, deployment, or security and privacy), giving 69 queries. We matched each query against titles and abstracts.
 - **Google Scholar:** searched by hand with the same terms as a supplementary check for missed papers. It cannot export results, so no Google Scholar counts are reported and it is not part of the totals below. Papers first found there count under "citation search and other sources".
 - **Citation search:** backward and forward, from the core papers and the other cited studies.
