@@ -44,22 +44,4 @@ Exclusion reasons: **R1** all models above 32B; **R2** meets neither C1 nor C2; 
 
 One author screened all records and coded all core papers; every decision is in `screening/` so it can be checked.
 
-## How to reproduce
 
-Requirements: Python 3.10+ with `openpyxl`, `matplotlib` and `numpy`.
-
-```bash
-pip install openpyxl matplotlib numpy
-
-# recompute the search counts
-python search/compute_counts.py
-
-# regenerate the corpus-overview figure (writes figures/fig4_overview.pdf and .png)
-python figures/plot_fig4.py
-```
-
-Run both commands from the repository root.
-
-## License
-
-Code: MIT. Data and spreadsheets: CC BY 4.0.
