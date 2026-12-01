@@ -7,7 +7,7 @@ This repository holds the materials behind the literature selection of an anonym
 | Folder / file | Contents |
 |---|---|
 | `PRISMA_diagram.pdf` | The PRISMA flow diagram of the study selection |
-| `search/` | Search results per database (ACL Anthology, arXiv, Semantic Scholar, Google Scholar), the cross-database overlap file, and the scripts that compute the counts and rerun the searches |
+| `search/` | Search results per database (ACL Anthology, arXiv, Semantic Scholar and OpenAlex), the cross-database overlap file, and the scripts that compute the counts and rerun the searches. Google Scholar was searched manually as a supplementary check for missed papers |
 | `screening/` | The screening decision for every record (stage, decision, reason) and a check of each core paper against the inclusion rule |
 | `coding/` | `coding.py`: the coding of the 63 core papers (method, domains, model families, year) |
 | `figures/` | `plot_fig4.py`: regenerates the corpus-overview figure from `coding/coding.py` |
