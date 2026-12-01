@@ -7,7 +7,7 @@ This repository holds the materials behind the literature selection of an anonym
 | Folder / file | Contents |
 |---|---|
 | `PRISMA_diagram.pdf` | The PRISMA flow diagram of the study selection |
-| `search/` | Search results per database (ACL Anthology, arXiv, Semantic Scholar, OpenAlex), the cross-database overlap file, and the scripts that compute the counts and rerun the searches |
+| `search/` | Search results per database (ACL Anthology, arXiv, Semantic Scholar, Google Scholar), the cross-database overlap file, and the scripts that compute the counts and rerun the searches |
 | `screening/` | The screening decision for every record (stage, decision, reason) and a check of each core paper against the inclusion rule |
 | `coding/` | `coding.py`: the coding of the 63 core papers (method, domains, model families, year) |
 | `figures/` | `plot_fig4.py`: regenerates the corpus-overview figure from `coding/coding.py` |
@@ -16,7 +16,7 @@ This repository holds the materials behind the literature selection of an anonym
 ## How the papers were found
 
 - **Databases:** ACL Anthology, arXiv, Semantic Scholar and OpenAlex, searched on 30 November 2026 for work dated January 2023 to August 2026.
-- **Queries:** one SLM term ("small language model", "compact language model", "lightweight language model") combined with one strand term (reasoning, deployment, or security and privacy), giving 69 queries. Each query was matched against titles and abstracts.
+- **Queries:** one SLM term ("small language model", "compact language model", "lightweight language model") combined with one strand term (reasoning, deployment, or security and privacy), giving 69 queries. We matched each query against titles and abstracts.
 - **Google Scholar:** searched by hand with the same terms as a supplementary check for missed papers. It cannot export results, so no Google Scholar counts are reported and it is not part of the totals below. Papers first found there count under "citation search and other sources".
 - **Citation search:** backward and forward, from the core papers and the other cited studies.
 
