@@ -42,6 +42,6 @@ A paper is a core paper if it was published between January 2023 and August 2026
 
 Exclusion reasons: **R1** all models above 32B; **R2** meets neither C1 nor C2; **R3** not an eligible publication (survey, thesis, dataset, outside the dates, not in English, no full text); **R4** meets C1 or C2 but was not coded into the core.
 
-One author screened all records and coded all core papers; every decision is in `screening/` so it can be checked.
+Screened all records and coded all core papers; every decision is in `screening/` so it can be checked.
 
 
