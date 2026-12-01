@@ -1,6 +1,6 @@
 # SLM Reasoning: Literature Selection and Corpus Data
 
-This repository holds the materials behind the literature selection of an anonymous survey on reasoning in small language models (SLMs, at most 32B active parameters) under deployment and security constraints. You can use it to check how the papers were found and selected and to regenerate the corpus-overview figure.
+This repository holds the materials behind the literature selection of an anonymous survey on reasoning in small language models under deployment and security constraints. You can use it to check how the papers were found and selected and to regenerate the corpus-overview figure.
 
 ## What is in this repository
 
@@ -15,9 +15,9 @@ This repository holds the materials behind the literature selection of an anonym
 
 ## How the papers were found
 
-- **Databases:** ACL Anthology, arXiv, Semantic Scholar and Google Scholar, covering January 2023 to August 2026.
+- **Databases:** ACL Anthology, arXiv, Semantic Scholar, and Google Scholar, covering January 2023 to August 2026.
 - **Queries:** one SLM term ("small language model", "compact language model", "lightweight language model") combined with one strand term (reasoning, deployment, or security and privacy), giving 69 queries. We matched each query against titles and abstracts.
-- **Google Scholar:** searched by hand with the same terms as a supplementary check for missed papers. It cannot export results, so no Google Scholar counts are reported and it is not part of the totals below. Papers first found there count under "citation search and other sources".
+- **Google Scholar:** searched by hand with the same terms as a supplementary check for missed papers. It cannot export results, so we report no Google Scholar counts, and it is not included in the totals below. Papers first found there count under "citation search and other sources".
 - **Citation search:** backward and forward, from the core papers and the other cited studies.
 
 ## Selection in numbers
@@ -42,6 +42,6 @@ A paper is a core paper if it was published between January 2023 and August 2026
 
 Exclusion reasons: **R1** all models above 32B; **R2** meets neither C1 nor C2; **R3** not an eligible publication (survey, thesis, dataset, outside the dates, not in English, no full text); **R4** meets C1 or C2 but was not coded into the core.
 
-Screened all records and coded all core papers; every decision is in `screening/` so it can be checked.
+Screened all records and coded all core papers; every decision is in `screening/` for review.
 
 
